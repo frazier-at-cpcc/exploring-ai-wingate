@@ -54,7 +54,68 @@
     <main class="flex-[3] px-6 md:px-10 py-8 md:border-r border-gray-200">
       <h2 class="text-navy text-lg font-bold font-sans mb-8">What We Covered</h2>
 
-      <!-- Sections will be added in Task 4 -->
+      <!-- Section 1: How LLMs Work -->
+      <article class="mb-8 pb-8 border-b border-gray-100">
+        <h3 class="text-navy text-base font-bold font-sans mb-3">How Large Language Models Actually Work</h3>
+        <div class="font-serif text-gray-700 text-sm leading-7 space-y-4">
+          <p>A large language model is, at its core, a prediction engine. It&rsquo;s software that was trained on a massive corpus of text &mdash; books, websites, articles, code, forums, encyclopedias &mdash; and learned statistical patterns in how language works. It does not understand content. It does not retrieve facts from a database. It assembles statistically likely sequences of text, one piece at a time.</p>
+          <p>The basic unit isn&rsquo;t even a word. LLMs process tokens &mdash; subword pieces. The word &ldquo;understanding&rdquo; becomes three tokens: &ldquo;under,&rdquo; &ldquo;stand,&rdquo; &ldquo;ing.&rdquo; This is why models can handle misspellings and new words, but it also means the model never &ldquo;reads&rdquo; your text the way you do. It processes numerical sequences. Everything an LLM does is one operation repeated: read all tokens so far, calculate the probability of every possible next token, select one, add it to the sequence, and repeat.</p>
+          <p>The output looks intelligent because the patterns were learned from trillions of words of human-written text. The sophistication is inherited, not generated. There is no reasoning engine, no comprehension module. The breakthrough that makes it feel coherent is the attention mechanism &mdash; when predicting the next word, the model weighs which previous words in the passage matter most, tracking relationships across the entire input rather than just the word immediately before.</p>
+          <p>Three technical concepts come up often. <strong>Temperature</strong> controls randomness &mdash; low temperature produces predictable, conservative responses; high temperature produces creative, varied, riskier ones. <strong>Context window</strong> is how much text the model can &ldquo;see&rdquo; at once, measured in tokens, ranging from thousands to millions. <strong>Fine-tuning</strong> is specializing a general model for a particular task &mdash; ChatGPT is a fine-tuned version of GPT, optimized for conversation. The base model is a general text predictor; the product you use has been shaped on top of that.</p>
+          <p>The practical takeaway: AI, without tools, is the most confident liar you&rsquo;ll ever meet. It doesn&rsquo;t browse the internet. It produces text from patterns learned during training. When it generates a citation, the output reads like a real citation because the model has seen thousands of them &mdash; not because it looked one up. This is hallucination, and it&rsquo;s a feature of the architecture, not a bug to be patched. AI detection tools work the same way &mdash; statistical patterns, not reading for meaning.</p>
+        </div>
+      </article>
+
+      <!-- Section 2: The Stoplight Framework -->
+      <article class="mb-8 pb-8 border-b border-gray-100">
+        <h3 class="text-navy text-base font-bold font-sans mb-3">The Stoplight Framework</h3>
+        <div class="font-serif text-gray-700 text-sm leading-7 space-y-4">
+          <p>We don&rsquo;t yet have shared language for when AI use is acceptable and when it isn&rsquo;t. The Stoplight Framework is a simple, assignment-level tool that gives faculty and students a common vocabulary.</p>
+          <p><span class="inline-block bg-green-700 text-white text-xs font-bold font-sans px-2 py-0.5 rounded mr-1">GREEN</span> AI use is encouraged or expected. Students brainstorm essay topics with AI, generate practice quiz questions from their notes, or use AI to survey a topic landscape before diving deeper. The learning happens in what the student does with the output, not in the output itself.</p>
+          <p><span class="inline-block bg-yellow-600 text-white text-xs font-bold font-sans px-2 py-0.5 rounded mr-1">YELLOW</span> AI is permitted with conditions. A student might use AI to help structure a paper but must write all content independently, or use AI to identify bugs in code but must explain the fix in their own words. Yellow assignments require guardrails: attribution of AI use, written reflection on what was changed and why, revision logs showing the process, or prior instructor permission.</p>
+          <p><span class="inline-block bg-red-700 text-white text-xs font-bold font-sans px-2 py-0.5 rounded mr-1">RED</span> AI use is not permitted. Timed in-class essays that assess unassisted writing ability. Oral examination responses that require verbal demonstration of knowledge. Portfolio reflection pieces where authentic voice is the point.</p>
+          <p>The framework is simple, but the boundaries aren&rsquo;t always clean. Consider: you allow AI for brainstorming. A student brainstorms with AI, then organizes their ideas with AI, then drafts a paragraph with AI. At what point did brainstorming become writing? The student followed the logic of each step. There is no clean line, and that&rsquo;s why policies need to be specific about process &mdash; not just classification.</p>
+          <p>The deeper lesson is that most academic integrity conflicts come from ambiguity, not dishonesty. Clear expectations before the assignment prevent detective work after it. A student who knows &ldquo;this is a yellow assignment &mdash; you may use AI to outline, but all prose must be yours, and submit your chat log&rdquo; has a completely different relationship to the tool than a student guessing where the line is.</p>
+        </div>
+      </article>
+
+      <!-- Section 3: CORE Prompting -->
+      <article class="mb-8 pb-8 border-b border-gray-100">
+        <h3 class="text-navy text-base font-bold font-sans mb-3">The CORE Prompting Framework</h3>
+        <div class="font-serif text-gray-700 text-sm leading-7 space-y-4">
+          <p>The quality of AI output depends entirely on the quality of the instruction. Vague in, vague out. The CORE framework gives faculty (and students) a repeatable structure for writing prompts that produce useful results:</p>
+          <p class="pl-4 border-l-2 border-gold">
+            <strong>C</strong>ontext &mdash; Who is the audience? What do they already know?<br>
+            <strong>O</strong>bjective &mdash; What should the output accomplish?<br>
+            <strong>R</strong>equirements &mdash; Format, length, constraints, tone.<br>
+            <strong>E</strong>xpectations &mdash; What does a good result look like? What should it avoid?
+          </p>
+          <p>The difference is dramatic. &ldquo;Explain photosynthesis&rdquo; produces generic, textbook-level output. &ldquo;Explain photosynthesis to a community college biology student who struggles with abstract processes. Use a kitchen analogy. Under 200 words.&rdquo; produces something targeted, tailored, and immediately useful. Same model, same knowledge base &mdash; different instruction.</p>
+          <p>Each element does measurable work. Remove context and the output doesn&rsquo;t match your audience. Remove requirements and you get the wrong format or length. Remove expectations and the model doesn&rsquo;t know what quality looks like. Faculty who tested this during the seminar &mdash; building a discipline-specific prompt live &mdash; saw the output improve with each element they added.</p>
+          <p>The most important mindset shift: iteration is the process. Your first prompt will rarely produce exactly what you want. That&rsquo;s normal. Revise the prompt based on what you see &mdash; this is skill, not magic. The same principle applies when teaching students to use AI: the ability to write a good prompt and critically evaluate the output is the competency, not the ability to get an answer on the first try.</p>
+        </div>
+      </article>
+
+      <!-- Section 4: Ethics and Edge Cases -->
+      <article class="mb-8 pb-8 border-b border-gray-100">
+        <h3 class="text-navy text-base font-bold font-sans mb-3">Ethics and Edge Cases</h3>
+        <div class="font-serif text-gray-700 text-sm leading-7 space-y-4">
+          <p>A student submits an excellent paper but can&rsquo;t explain any of its arguments in a follow-up conversation. They become defensive when asked. It could be legitimate work by a student who struggles verbally, anxiety about being accused rather than guilt, or genuinely different skills in writing versus speaking. Or it could be AI-generated work the student can&rsquo;t defend, defensiveness masking dishonesty, or a pattern worth investigating further. You don&rsquo;t know. The question isn&rsquo;t &ldquo;what&rsquo;s the answer&rdquo; &mdash; it&rsquo;s &ldquo;what&rsquo;s your process?&rdquo;</p>
+          <p>Equity adds another layer. You teach two sections of the same course. One has students with reliable laptops and internet access. The other does not. How do you set AI policy across both? A blanket ban penalizes students in the first section who could benefit from the tool. Blanket permission advantages those with access over those without. Same policy, same intent &mdash; but equal treatment and equitable treatment point in different directions. There&rsquo;s no clean answer, and the seminar didn&rsquo;t pretend there was one.</p>
+          <p>The session worked through these scenarios not to arrive at a &ldquo;correct&rdquo; response but to model how to think through hard situations. The answer to the opening scenario &mdash; your best student submits a suspiciously polished paper &mdash; depends on decisions you haven&rsquo;t made yet: what your AI policy says, how you communicated it, and what process you have for conversations like that one. Those decisions are yours. The seminar was about giving you the framework and the language to make them well.</p>
+        </div>
+      </article>
+
+      <!-- Section 5: Practical Applications -->
+      <article class="mb-6">
+        <h3 class="text-navy text-base font-bold font-sans mb-3">Practical Applications for Faculty</h3>
+        <div class="font-serif text-gray-700 text-sm leading-7 space-y-4">
+          <p>AI is most immediately useful for the tasks faculty do repeatedly with minor variations &mdash; the work that eats hours but doesn&rsquo;t require deep original thinking. Rubric generation is a prime example: &ldquo;Create a 4-level rubric for a persuasive essay assignment in a first-year composition course. Levels: Exemplary, Proficient, Developing, Beginning. Criteria: thesis clarity, evidence use, organization, and mechanics. Use student-friendly language.&rdquo; AI produces serviceable first drafts of rubric language. You edit for your standards &mdash; you don&rsquo;t start from scratch.</p>
+          <p>Discussion board seeding is another high-value application. Generating three Bloom&rsquo;s-Analyze-level discussion prompts for a specific reading, targeted at sophomores with mixed engagement levels, inviting productive disagreement without a single correct answer &mdash; that kind of specificity changes the output dramatically compared to &ldquo;write some discussion questions.&rdquo; The same principle applies to study guide creation, where AI handles the structure (key terms, practice questions, self-assessment checklist) and you refine the content.</p>
+          <p>Email drafting is a quieter win. A professional but warm email to a student who has missed three consecutive classes &mdash; expressing concern, referencing institutional support resources, asking them to meet during office hours, tone supportive rather than punitive &mdash; is a task you do repeatedly with minor variations. AI handles it competently. Assessment item refinement connects directly back to the CORE framework: taking a recall-level question like &ldquo;What is the definition of photosynthesis?&rdquo; and converting it to an application-level question with plausible distractors and answer explanations elevates the rigor of your assessments without the tedious rewriting.</p>
+          <p>The through-line across all of these: AI is not replacing faculty judgment. It&rsquo;s handling the structural, repetitive parts of the work so you can focus your expertise where it actually matters &mdash; on the substance, the standards, and the students.</p>
+        </div>
+      </article>
 
     </main>
 
