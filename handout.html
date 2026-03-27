@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exploring AI — Quick Reference</title>
+  <style>
+    @page { size: letter; margin: 0.6in; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 9.5pt; color: #222; line-height: 1.45; }
+    h1 { font-size: 16pt; color: #00235D; margin-bottom: 2pt; }
+    h2 { font-size: 11pt; color: #00235D; margin-top: 14pt; margin-bottom: 4pt; border-bottom: 1.5pt solid #C79C2A; padding-bottom: 2pt; }
+    h3 { font-size: 9.5pt; color: #00235D; margin-top: 8pt; margin-bottom: 2pt; }
+    .subtitle { font-size: 10pt; color: #C79C2A; margin-bottom: 10pt; }
+    .two-col { display: flex; gap: 24pt; }
+    .col { flex: 1; }
+    .badge { display: inline-block; color: white; font-size: 7.5pt; font-weight: bold; padding: 1pt 5pt; border-radius: 2pt; margin-right: 3pt; }
+    .green { background: #2E7D32; }
+    .yellow { background: #E6A000; }
+    .red { background: #C62828; }
+    .prompt-box { background: #f5f5f5; border-left: 3pt solid #C79C2A; padding: 6pt 8pt; margin: 6pt 0; font-size: 8.5pt; line-height: 1.4; }
+    .core-letter { font-weight: bold; color: #C79C2A; font-size: 10pt; }
+    ul { padding-left: 14pt; margin-top: 3pt; }
+    li { margin-bottom: 2pt; }
+    .footer { margin-top: 14pt; padding-top: 6pt; border-top: 1pt solid #ccc; font-size: 7.5pt; color: #888; text-align: center; }
+    @media print { body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+  </style>
+</head>
+<body>
+
+<h1>Exploring AI in the Classroom</h1>
+<div class="subtitle">Quick Reference &mdash; Wingate University Faculty Seminar, Spring 2026</div>
+
+<div class="two-col">
+<div class="col">
+
+<h2>The Stoplight Framework</h2>
+<p style="margin-bottom: 6pt;">Use per-assignment to communicate AI expectations clearly.</p>
+
+<p><span class="badge green">GREEN</span> <strong>AI encouraged.</strong> Brainstorming topics, generating practice quizzes, surveying a research landscape. The learning is in what the student does with the output.</p>
+
+<p style="margin-top: 4pt;"><span class="badge yellow">YELLOW</span> <strong>Permitted with conditions.</strong> AI-assisted outlines (student writes all prose), code debugging (student explains the fix). Requires: attribution, reflection, revision log, or instructor permission.</p>
+
+<p style="margin-top: 4pt;"><span class="badge red">RED</span> <strong>Not permitted.</strong> Timed in-class essays, oral exams, portfolio reflections. Assesses unassisted ability or authentic voice.</p>
+
+<p style="margin-top: 6pt; font-style: italic; font-size: 8.5pt; color: #555;">Most academic integrity conflicts come from ambiguity, not dishonesty. Clear expectations before the assignment prevent detective work after it.</p>
+
+<h2>The CORE Prompting Framework</h2>
+<p style="margin-bottom: 4pt;">Structure every prompt with four elements:</p>
+<p><span class="core-letter">C</span>ontext &mdash; Who is the audience? What do they know?</p>
+<p><span class="core-letter">O</span>bjective &mdash; What should the output accomplish?</p>
+<p><span class="core-letter">R</span>equirements &mdash; Format, length, constraints, tone.</p>
+<p><span class="core-letter">E</span>xpectations &mdash; What does good look like? What to avoid?</p>
+
+<p style="margin-top: 6pt; font-size: 8.5pt;">Removing any element degrades results. Vague in, vague out. Iteration is normal &mdash; revise the prompt, not just the output.</p>
+
+</div>
+<div class="col">
+
+<h2>Sample Faculty Prompts</h2>
+
+<h3>Rubric Generation</h3>
+<div class="prompt-box">"Create a 4-level rubric for a persuasive essay in a first-year composition course. Levels: Exemplary, Proficient, Developing, Beginning. Criteria: thesis clarity, evidence use, organization, mechanics. Use student-friendly language."</div>
+
+<h3>Discussion Board Seeding</h3>
+<div class="prompt-box">"Generate three discussion prompts for an undergraduate sociology reading about social media and identity. Target Bloom's 'Analyze' level. Each should invite productive disagreement without a single correct answer. Audience: sophomores with mixed engagement."</div>
+
+<h3>Assessment Item Refinement</h3>
+<div class="prompt-box">"Take this recall-level question: 'What is the definition of photosynthesis?' Convert it to an application-level question for an introductory biology exam. Include four options with one correct answer and three plausible distractors. Explain why each distractor is wrong."</div>
+
+<h2>Key Reminders</h2>
+<ul>
+  <li>AI predicts patterns &mdash; it doesn't understand content</li>
+  <li>Hallucination is architectural, not a bug to be fixed</li>
+  <li>AI detection tools have significant false-positive rates</li>
+  <li>AI produces first drafts &mdash; your expertise refines them</li>
+  <li>Policies should specify <em>process</em>, not just classification</li>
+  <li>The prompt is the lever &mdash; specific instructions produce dramatically better output</li>
+</ul>
+
+</div>
+</div>
+
+<div class="footer">
+  Dr. Frazier A. Smith &middot; Central Piedmont Community College &middot; f.smith@wingate.edu
+</div>
+
+</body>
+</html>
